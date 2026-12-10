@@ -73,6 +73,8 @@ describe("portfolio experience", () => {
         }
         expect(document.querySelector('a[href="https://github.com/jonbiro"]')?.relList.contains("me")).toBe(true);
         expect(document.querySelector('a[href="https://www.linkedin.com/in/jonathanbiro/"]')?.relList.contains("me")).toBe(true);
+        expect(document.querySelector('a[href="https://yoni.dev/"]')?.relList.contains("me")).toBe(true);
+        expect(document.querySelector('a[href="https://biro.dev/"]')).not.toBeNull();
     });
 
     it("copies the professional contact address", async () => {
