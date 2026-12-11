@@ -57,17 +57,6 @@ npm run build
 
 `netlify.toml` sets `VITE_SITE_URL=https://jonathanbiro.com`. The build emits a portable browser bundle in `dist/client`, generates production discovery files, replaces the inline-script CSP placeholder with the exact SHA-256 hash from the built HTML, and verifies the release artifact before Netlify can publish it.
 
-## Deploy on GitHub Pages
-
-1. In GitHub, open `Settings` > `Pages`.
-2. Under `Build and deployment`, set `Source` to `GitHub Actions`.
-3. Run the `Deploy to GitHub Pages` workflow manually. Push-triggered Pages deployment is disabled because Netlify is the production host.
-
-The workflow in `.github/workflows/deploy-pages.yml` automatically:
-- Detects user-site vs project-site URLs.
-- Sets `VITE_BASE_PATH` and `VITE_SITE_URL` for the build.
-- Deploys the browser bundle from `dist/client` to GitHub Pages.
-
 ## Production Notes
 
 - SEO and social tags are configured in `index.html`.

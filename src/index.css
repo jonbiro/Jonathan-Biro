@@ -90,6 +90,7 @@ section[tabindex="-1"]:focus, main[tabindex="-1"]:focus { outline: none; }
 .eng-background { display: grid; grid-template-columns: 1fr 1.25fr; gap: 55px; }
 .eng-background p:not(.eng-eyebrow) { color: #aab4c0; margin: 0 0 18px; }
 .eng-background a { font-size: 14px; }
+.eng-background p a { font-size: inherit; }
 .eng-experience { display: grid; grid-template-columns: 1fr 1.8fr; gap: 64px; }
 .eng-experience .eng-section-heading { margin: 0; }
 .eng-experience .eng-section-heading a { display: inline-block; margin-top: 24px; font-size: .875rem; }
